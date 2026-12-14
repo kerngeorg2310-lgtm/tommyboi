@@ -13,10 +13,10 @@ html{scroll-behavior:smooth}
 body{background:#101010;color:white;font-family:Arial,sans-serif;line-height:1.6}
 
 header{
-position:sticky;top:0;z-index:1000;
-background:#080808;border-bottom:2px solid #e21b23;
-padding:17px 6%;display:flex;justify-content:space-between;
-align-items:center;gap:15px;flex-wrap:wrap
+position:sticky;top:0;z-index:1000;background:#080808;
+border-bottom:2px solid #e21b23;padding:17px 6%;
+display:flex;justify-content:space-between;align-items:center;
+gap:15px;flex-wrap:wrap
 }
 .logo{font-size:27px;font-weight:900;color:white;text-decoration:none;letter-spacing:2px}
 .logo span,.section-title span,.hero h1 span{color:#e21b23}
@@ -42,25 +42,21 @@ url("https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=c
 .section-description{color:#aaa;margin-bottom:32px;max-width:900px}
 
 .main-button,.small-button{
-display:inline-block;background:#df1c25;color:white;
-padding:13px 24px;text-decoration:none;font-weight:bold;
-border-radius:4px;transition:.3s
+display:inline-block;background:#df1c25;color:white;padding:13px 24px;
+text-decoration:none;font-weight:bold;border-radius:4px;transition:.3s
 }
 .main-button:hover,.small-button:hover{background:#a90d14;transform:translateY(-3px)}
 
-.cards{
-display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:23px
-}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:23px}
 .card{
-background:#1b1b1b;border:1px solid #303030;
-border-radius:8px;overflow:hidden;transition:.3s
+background:#1b1b1b;border:1px solid #303030;border-radius:8px;
+overflow:hidden;transition:.3s
 }
 .card:hover{transform:translateY(-6px);border-color:#e21b23;box-shadow:0 10px 30px #dc141e22}
 .card img{width:100%;height:240px;object-fit:cover;display:block;background:#292929}
 .card-content{padding:20px}
 .card h3{font-size:21px;margin-bottom:10px}
-.card p{color:#bbb;font-size:14px;line-height:1.7}
+.card p{color:#bbb;font-size:14px;line-height:1.7;margin-bottom:9px}
 .tag{display:inline-block;color:#ff454d;font-size:12px;font-weight:bold;text-transform:uppercase;margin-bottom:9px}
 .news-card img{height:190px}
 .fight-card img{height:220px}
@@ -94,8 +90,7 @@ padding:20px;margin-bottom:15px;border-radius:5px
 display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px
 }
 .gallery-grid img{
-width:100%;height:250px;object-fit:cover;
-border-radius:7px;transition:.3s
+width:100%;height:250px;object-fit:cover;border-radius:7px;transition:.3s
 }
 .gallery-grid img:hover{transform:scale(1.03)}
 
@@ -104,7 +99,6 @@ background:#080808;border-top:2px solid #d71920;
 text-align:center;padding:30px;color:#888
 }
 footer strong{color:white}
-
 .back-link{display:inline-block;color:#ff454d;text-decoration:none;font-weight:bold;margin-top:25px}
 
 @media(max-width:700px){
@@ -133,7 +127,6 @@ nav{justify-content:center;gap:12px}
 
 <!-- STARTSEITE -->
 <section class="page active" id="home">
-
 <div class="hero">
 <div class="hero-content">
 <h1>Willkommen in der Welt des <span>Boxens</span></h1>
@@ -144,43 +137,23 @@ nav{justify-content:center;gap:12px}
 
 <div class="container">
 <h2 class="section-title">Die Welt des <span>Boxsports</span></h2>
-<p class="section-description">
-Boxen ist eine der bekanntesten Kampfsportarten der Welt.
-Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
-</p>
+<p class="section-description">Boxen ist eine der bekanntesten Kampfsportarten der Welt. Es verbindet Technik, Ausdauer, Konzentration und Disziplin.</p>
 
 <div class="cards">
-
 <a href="#training" class="card" style="text-decoration:none;color:white">
 <img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=800&q=85" alt="Boxtraining">
-<div class="card-content">
-<span class="tag">Training</span>
-<h3>Training</h3>
-<p>Technik, Beinarbeit, Kondition und Trainingsmethoden.</p>
-<span class="small-button">Mehr erfahren</span>
-</div>
+<div class="card-content"><span class="tag">Training</span><h3>Training</h3><p>Technik, Beinarbeit, Kondition und Trainingsmethoden.</p><span class="small-button">Mehr erfahren</span></div>
 </a>
 
 <a href="#ring" class="card" style="text-decoration:none;color:white">
 <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=85" alt="Boxring">
-<div class="card-content">
-<span class="tag">Wettkampf</span>
-<h3>Der Boxring</h3>
-<p>Der Aufbau des Rings, die Seile und die Aufgaben des Ringrichters.</p>
-<span class="small-button">Mehr erfahren</span>
-</div>
+<div class="card-content"><span class="tag">Wettkampf</span><h3>Der Boxring</h3><p>Der Aufbau des Rings, die Seile und die Aufgaben des Ringrichters.</p><span class="small-button">Mehr erfahren</span></div>
 </a>
 
 <a href="#equipment" class="card" style="text-decoration:none;color:white">
 <img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxausrüstung">
-<div class="card-content">
-<span class="tag">Ausrüstung</span>
-<h3>Ausrüstung</h3>
-<p>Handschuhe, Bandagen, Zahnschutz und weitere Ausrüstung.</p>
-<span class="small-button">Mehr erfahren</span>
-</div>
+<div class="card-content"><span class="tag">Ausrüstung</span><h3>Ausrüstung</h3><p>Handschuhe, Bandagen, Zahnschutz und weitere Ausrüstung.</p><span class="small-button">Mehr erfahren</span></div>
 </a>
-
 </div>
 
 <div class="info-box">
@@ -195,43 +168,16 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <div class="container">
 <h2 class="section-title">Box-<span>Training</span></h2>
 <p class="section-description">Die wichtigsten Bestandteile eines Boxtrainings.</p>
-
 <img class="detail-image" src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=1200&q=85" alt="Boxtraining">
 
-<div class="detail-section">
-<h3>1. Aufwärmen</h3>
-<p>Vor dem Training wird der Körper mit leichter Bewegung und Mobilitätsübungen vorbereitet. Dadurch werden Muskeln und Gelenke auf die Belastung eingestellt.</p>
-</div>
+<div class="detail-section"><h3>1. Aufwärmen</h3><p>Vor dem Training wird der Körper mit leichter Bewegung und Mobilitätsübungen vorbereitet. Dadurch werden Muskeln und Gelenke auf die Belastung eingestellt.</p></div>
+<div class="detail-section"><h3>2. Grundstellung und Deckung</h3><p>Eine stabile Grundstellung hilft dabei, das Gleichgewicht zu halten. Die Hände schützen den Kopf und die Ellbogen bleiben nahe am Körper.</p></div>
+<div class="detail-section"><h3>3. Beinarbeit</h3><p>Die Beinarbeit ist ein wichtiger Teil des Boxens. Boxer müssen ihre Position verändern, Abstand kontrollieren und dabei das Gleichgewicht behalten.</p></div>
+<div class="detail-section"><h3>4. Schlagtechniken</h3><p>Zu den grundlegenden Schlägen gehören Jab, Cross, Haken und Aufwärtshaken. Jeder Schlag hat eine andere Bewegung und Aufgabe.</p></div>
+<div class="detail-section"><h3>5. Kondition und Koordination</h3><p>Seilspringen, Schattenboxen und Übungen am Boxsack können Ausdauer, Rhythmus und Koordination verbessern.</p></div>
+<div class="detail-section"><h3>6. Erholung</h3><p>Nach dem Training sind Ruhe, Schlaf und ausreichende Flüssigkeitszufuhr wichtig. Erholung gehört zu einem guten Trainingsplan.</p></div>
 
-<div class="detail-section">
-<h3>2. Grundstellung und Deckung</h3>
-<p>Eine stabile Grundstellung hilft dabei, das Gleichgewicht zu halten. Die Hände schützen den Kopf und die Ellbogen bleiben nahe am Körper.</p>
-</div>
-
-<div class="detail-section">
-<h3>3. Beinarbeit</h3>
-<p>Die Beinarbeit ist ein wichtiger Teil des Boxens. Boxer müssen ihre Position verändern, Abstand kontrollieren und dabei das Gleichgewicht behalten.</p>
-</div>
-
-<div class="detail-section">
-<h3>4. Schlagtechniken</h3>
-<p>Zu den grundlegenden Schlägen gehören Jab, Cross, Haken und Aufwärtshaken. Jeder Schlag hat eine andere Bewegung und Aufgabe.</p>
-</div>
-
-<div class="detail-section">
-<h3>5. Kondition und Koordination</h3>
-<p>Seilspringen, Schattenboxen und Übungen am Boxsack können Ausdauer, Rhythmus und Koordination verbessern.</p>
-</div>
-
-<div class="detail-section">
-<h3>6. Erholung</h3>
-<p>Nach dem Training sind Ruhe, Schlaf und ausreichende Flüssigkeitszufuhr wichtig. Erholung gehört zu einem guten Trainingsplan.</p>
-</div>
-
-<div class="info-box">
-<h3>Wichtig</h3>
-<p>Boxtechniken sollten in einem Verein unter Anleitung qualifizierter Trainer gelernt werden. Sparring sollte nur beaufsichtigt und mit geeigneter Schutzausrüstung stattfinden.</p>
-</div>
+<div class="info-box"><h3>Wichtig</h3><p>Boxtechniken sollten in einem Verein unter Anleitung qualifizierter Trainer gelernt werden. Sparring sollte nur beaufsichtigt und mit geeigneter Schutzausrüstung stattfinden.</p></div>
 <a class="back-link" href="#home">← Zurück zur Startseite</a>
 </div>
 </section>
@@ -241,38 +187,14 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <div class="container">
 <h2 class="section-title">Der <span>Boxring</span></h2>
 <p class="section-description">Der Boxring ist der Bereich, in dem zwei Boxer nach festgelegten Regeln gegeneinander antreten.</p>
-
 <img class="detail-image" src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1200&q=85" alt="Boxring">
 
-<div class="detail-section">
-<h3>Aufbau des Rings</h3>
-<p>Ein Boxring hat eine quadratische Kampffläche. Er wird von Seilen begrenzt, die an Eckpfosten befestigt sind. Der Boden ist gepolstert.</p>
-</div>
-
-<div class="detail-section">
-<h3>Die vier Ecken</h3>
-<p>Beide Boxer haben ihre eigene Ecke. Dort können sie sich in den Pausen ausruhen und von ihrem Trainerteam betreut werden.</p>
-</div>
-
-<div class="detail-section">
-<h3>Die Ringseile</h3>
-<p>Die Seile markieren die Grenze der Kampffläche. Sie helfen dabei, den Kampfbereich klar zu definieren.</p>
-</div>
-
-<div class="detail-section">
-<h3>Der Ringrichter</h3>
-<p>Der Ringrichter kontrolliert den Kampf, achtet auf die Regeln und kann einen Kampf unterbrechen oder beenden.</p>
-</div>
-
-<div class="detail-section">
-<h3>Die Punktrichter</h3>
-<p>Die Punktrichter bewerten die einzelnen Runden. Sie achten auf saubere Treffer, effektives Boxen und die Leistung der Sportler.</p>
-</div>
-
-<div class="info-box">
-<h3>Interessant</h3>
-<p>Die genauen Maße und technischen Anforderungen eines Boxrings können je nach Verband und Wettbewerb unterschiedlich sein.</p>
-</div>
+<div class="detail-section"><h3>Aufbau des Rings</h3><p>Ein Boxring hat eine quadratische Kampffläche. Er wird von Seilen begrenzt, die an Eckpfosten befestigt sind. Der Boden ist gepolstert.</p></div>
+<div class="detail-section"><h3>Die vier Ecken</h3><p>Beide Boxer haben ihre eigene Ecke. Dort können sie sich in den Pausen ausruhen und von ihrem Trainerteam betreut werden.</p></div>
+<div class="detail-section"><h3>Die Ringseile</h3><p>Die Seile markieren die Grenze der Kampffläche. Sie helfen dabei, den Kampfbereich klar zu definieren.</p></div>
+<div class="detail-section"><h3>Der Ringrichter</h3><p>Der Ringrichter kontrolliert den Kampf, achtet auf die Regeln und kann einen Kampf unterbrechen oder beenden.</p></div>
+<div class="detail-section"><h3>Die Punktrichter</h3><p>Die Punktrichter bewerten die einzelnen Runden. Sie achten auf saubere Treffer, effektives Boxen und die Leistung der Sportler.</p></div>
+<div class="info-box"><h3>Interessant</h3><p>Die genauen Maße und technischen Anforderungen eines Boxrings können je nach Verband und Wettbewerb unterschiedlich sein.</p></div>
 <a class="back-link" href="#home">← Zurück zur Startseite</a>
 </div>
 </section>
@@ -284,45 +206,13 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <p class="section-description">Die richtige Ausrüstung ist ein wichtiger Bestandteil des Boxsports.</p>
 
 <div class="cards">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxhandschuhe">
-<div class="card-content">
-<h3>Boxhandschuhe</h3>
-<p>Sie polstern die Hände und schützen beim Training und Wettkampf. Das Gewicht richtet sich nach Trainingsart und Regelwerk.</p>
-</div>
+<div class="card"><img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxhandschuhe"><div class="card-content"><h3>Boxhandschuhe</h3><p>Sie polstern die Hände und schützen beim Training und Wettkampf. Das Gewicht richtet sich nach Trainingsart und Regelwerk.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=85" alt="Bandagen"><div class="card-content"><h3>Bandagen</h3><p>Bandagen werden unter den Handschuhen getragen. Sie unterstützen den Schutz der Hände und Handgelenke.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Zahnschutz"><div class="card-content"><h3>Zahnschutz</h3><p>Ein passender Zahnschutz schützt Zähne und Mundbereich und gehört bei vielen Trainingsformen zur Ausrüstung.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85" alt="Sportkleidung"><div class="card-content"><h3>Sportkleidung</h3><p>Bequeme Kleidung und passende Sportschuhe ermöglichen freie Bewegung und einen sicheren Stand.</p></div></div>
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=85" alt="Sportausrüstung">
-<div class="card-content">
-<h3>Bandagen</h3>
-<p>Bandagen werden unter den Handschuhen getragen. Sie unterstützen den Schutz der Hände und Handgelenke.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Training">
-<div class="card-content">
-<h3>Zahnschutz</h3>
-<p>Ein passender Zahnschutz schützt Zähne und Mundbereich und gehört bei vielen Trainingsformen zur Ausrüstung.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85" alt="Fitnessstudio">
-<div class="card-content">
-<h3>Sportkleidung</h3>
-<p>Bequeme Kleidung und passende Sportschuhe ermöglichen freie Bewegung und einen sicheren Stand.</p>
-</div>
-</div>
-
-</div>
-
-<div class="info-box">
-<h3>Weitere Schutzausrüstung</h3>
-<p>Je nach Alter, Trainingsform und Verband können Kopfschutz und weitere Schutzkleidung vorgeschrieben oder empfohlen sein. Die Auswahl sollte mit dem Trainer abgestimmt werden.</p>
-</div>
+<div class="info-box"><h3>Weitere Schutzausrüstung</h3><p>Je nach Alter, Trainingsform und Verband können Kopfschutz und weitere Schutzkleidung vorgeschrieben oder empfohlen sein. Die Auswahl sollte mit dem Trainer abgestimmt werden.</p></div>
 <a class="back-link" href="#home">← Zurück zur Startseite</a>
 </div>
 </section>
@@ -336,75 +226,38 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <div class="cards">
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Tyson_the_most_iconic_photo.jpg" alt="Mike Tyson" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">USA · Schwergewicht</span>
-<h3>Mike Tyson</h3>
-<p>Mike Tyson wurde 1986 im Alter von 20 Jahren der jüngste Schwergewichtsweltmeister der Geschichte. Er war für seine Explosivität, schnellen Kombinationen und seinen aggressiven Boxstil bekannt.</p>
-<p>Er gewann mehrere Weltmeistertitel und gehörte über viele Jahre zu den bekanntesten Gesichtern des Boxsports. Seine Karriere war auch von schwierigen persönlichen und sportlichen Phasen geprägt.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Tyson_Portrait.jpg" alt="Mike Tyson">
+<div class="card-content"><span class="tag">USA · Schwergewicht</span><h3>Mike Tyson</h3><p>Mike Tyson wurde 1986 im Alter von 20 Jahren der jüngste Schwergewichtsweltmeister der Geschichte. Er war für seine Explosivität, schnellen Kombinationen und seinen aggressiven Boxstil bekannt.</p><p>Er gewann mehrere Weltmeistertitel und gehörte über viele Jahre zu den bekanntesten Gesichtern des Boxsports. Seine Karriere war auch von schwierigen persönlichen und sportlichen Phasen geprägt.</p></div>
 </div>
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_NYWTS.jpg" alt="Muhammad Ali" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">USA · Schwergewicht</span>
-<h3>Muhammad Ali</h3>
-<p>Muhammad Ali gilt als einer der bedeutendsten Boxer aller Zeiten. Er gewann dreimal die Weltmeisterschaft im Schwergewicht.</p>
-<p>Ali war für seine Schnelligkeit, Beinarbeit und sein Selbstbewusstsein bekannt. Seine Kämpfe gegen Joe Frazier und George Foreman gehören zur Boxgeschichte.</p>
-<p>Neben dem Sport wurde er durch sein gesellschaftliches Engagement weltweit bekannt.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_portrait_in_Muhammad_Ali_The_Legend_Lives_On.jpg" alt="Muhammad Ali">
+<div class="card-content"><span class="tag">USA · Schwergewicht</span><h3>Muhammad Ali</h3><p>Muhammad Ali gilt als einer der bedeutendsten Boxer aller Zeiten. Er gewann dreimal die Weltmeisterschaft im Schwergewicht.</p><p>Ali war für seine Schnelligkeit, Beinarbeit und sein Selbstbewusstsein bekannt. Seine Kämpfe gegen Joe Frazier und George Foreman gehören zur Boxgeschichte.</p><p>Neben dem Sport wurde er durch sein gesellschaftliches Engagement weltweit bekannt.</p></div>
 </div>
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Floyd_Mayweather,_Jr._cropped.jpg" alt="Floyd Mayweather" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">USA · Mehrere Gewichtsklassen</span>
-<h3>Floyd Mayweather Jr.</h3>
-<p>Floyd Mayweather beendete seine Profikarriere mit 50 Siegen und keiner Niederlage. Er gewann Weltmeistertitel in fünf Gewichtsklassen.</p>
-<p>Seine Stärken waren defensive Technik, präzises Timing und taktische Anpassungsfähigkeit. Sein Kampf gegen Manny Pacquiao 2015 war eines der meistbeachteten Boxereignisse seiner Zeit.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Floyd_Mayweather,_Jr._cropped.jpg" alt="Floyd Mayweather">
+<div class="card-content"><span class="tag">USA · Mehrere Gewichtsklassen</span><h3>Floyd Mayweather Jr.</h3><p>Floyd Mayweather beendete seine Profikarriere mit 50 Siegen und keiner Niederlage. Er gewann Weltmeistertitel in fünf Gewichtsklassen.</p><p>Seine Stärken waren defensive Technik, präzises Timing und taktische Anpassungsfähigkeit. Sein Kampf gegen Manny Pacquiao 2015 war eines der meistbeachteten Boxereignisse seiner Zeit.</p></div>
 </div>
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manny_Pacquiao_2019.jpg" alt="Manny Pacquiao" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">Philippinen · Mehrere Gewichtsklassen</span>
-<h3>Manny Pacquiao</h3>
-<p>Manny Pacquiao wurde Weltmeister in acht verschiedenen Gewichtsklassen. Das ist eine außergewöhnliche Leistung in der Boxgeschichte.</p>
-<p>Er war für seine Geschwindigkeit, Beinarbeit und offensiven Kombinationen bekannt. Auf den Philippinen wurde er zu einer nationalen Sportikone.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manny_Pacquiao.jpg" alt="Manny Pacquiao">
+<div class="card-content"><span class="tag">Philippinen · Mehrere Gewichtsklassen</span><h3>Manny Pacquiao</h3><p>Manny Pacquiao wurde Weltmeister in acht verschiedenen Gewichtsklassen. Das ist eine außergewöhnliche Leistung in der Boxgeschichte.</p><p>Er war für seine Geschwindigkeit, Beinarbeit und offensiven Kombinationen bekannt. Auf den Philippinen wurde er zu einer nationalen Sportikone.</p></div>
 </div>
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oleksandr_Usyk.jpg" alt="Oleksandr Usyk" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">Ukraine · Cruiser- und Schwergewicht</span>
-<h3>Oleksandr Usyk</h3>
-<p>Oleksandr Usyk gewann 2012 olympisches Gold und wurde später unangefochtener Weltmeister im Cruisergewicht.</p>
-<p>Danach wechselte er ins Schwergewicht. Er ist für seine Beweglichkeit, sein Tempo und seine technische Vielfalt bekannt.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oleksandr_Usyk.jpg" alt="Oleksandr Usyk">
+<div class="card-content"><span class="tag">Ukraine · Cruiser- und Schwergewicht</span><h3>Oleksandr Usyk</h3><p>Oleksandr Usyk gewann 2012 olympisches Gold und wurde später unangefochtener Weltmeister im Cruisergewicht.</p><p>Danach wechselte er ins Schwergewicht. Er ist für seine Beweglichkeit, sein Tempo und seine technische Vielfalt bekannt.</p></div>
 </div>
 
 <div class="card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin_2017.jpg" alt="Gennady Golovkin" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">Kasachstan · Mittelgewicht</span>
-<h3>Gennady „GGG“ Golovkin</h3>
-<p>Gennady Golovkin wurde am 8. April 1982 in Karaganda, Kasachstan, geboren. Schon als Amateur gehörte er zur Weltspitze. Bei den Olympischen Spielen 2004 in Athen gewann er die Silbermedaille im Mittelgewicht.</p>
-<p>Als Profi wurde er mehrfacher Weltmeister im Mittelgewicht und gewann Titel der Verbände WBA, WBC, IBF und IBO.</p>
-<p>Golovkin war für seinen starken Jab, seine präzisen Kombinationen und seine Schlagkraft bekannt. Seine Profibilanz lautet 42 Siege, 2 Niederlagen und 1 Unentschieden. 37 seiner Siege erzielte er durch K.o.</p>
-<p>Er verteidigte seinen Weltmeistertitel im Mittelgewicht 20-mal in Folge. Seine drei Kämpfe gegen Saúl „Canelo“ Álvarez gehören zu den bekanntesten Begegnungen seiner Karriere.</p>
-<p>Golovkin ist eine wichtige Persönlichkeit des kasachischen Sports. Seit 2024 ist er Präsident des Nationalen Olympischen Komitees von Kasachstan.</p>
-</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin.jpg" alt="Gennady Golovkin">
+<div class="card-content"><span class="tag">Kasachstan · Mittelgewicht</span><h3>Gennady „GGG“ Golovkin</h3><p>Gennady Golovkin wurde am 8. April 1982 in Karaganda, Kasachstan, geboren. Schon als Amateur gehörte er zur Weltspitze. Bei den Olympischen Spielen 2004 in Athen gewann er die Silbermedaille im Mittelgewicht.</p><p>Als Profi wurde er mehrfacher Weltmeister im Mittelgewicht und gewann Titel der Verbände WBA, WBC, IBF und IBO.</p><p>Golovkin war für seinen starken Jab, seine präzisen Kombinationen und seine Schlagkraft bekannt. Seine Profibilanz lautet 42 Siege, 2 Niederlagen und 1 Unentschieden. 37 seiner Siege erzielte er durch K.o.</p><p>Er verteidigte seinen Weltmeistertitel im Mittelgewicht 20-mal in Folge. Seine drei Kämpfe gegen Saúl „Canelo“ Álvarez gehören zu den bekanntesten Begegnungen seiner Karriere.</p><p>Golovkin ist eine wichtige Persönlichkeit des kasachischen Sports. Seit 2024 ist er Präsident des Nationalen Olympischen Komitees von Kasachstan.</p></div>
 </div>
 
 </div>
 
-<div class="info-box">
-<h3>Gennady Golovkin und Kasachstan</h3>
-<p>Golovkins Erfolge machten das Boxen in Kasachstan international noch bekannter. Er wurde zu einem Vorbild für viele junge Sportler und repräsentiert sein Heimatland auf der internationalen Sportbühne.</p>
-</div>
+<div class="info-box"><h3>Gennady Golovkin und Kasachstan</h3><p>Golovkins Erfolge machten das Boxen in Kasachstan international noch bekannter. Er wurde zu einem Vorbild für viele junge Sportler und repräsentiert sein Heimatland auf der internationalen Sportbühne.</p></div>
 </div>
 </section>
 
@@ -416,84 +269,29 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 
 <div class="cards">
 
-<div class="card news-card">
-<img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=85" alt="Boxring">
-<div class="card-content">
-<span class="tag">Boxgeschichte</span>
-<h3>Die Geschichte des modernen Boxens</h3>
-<p>Das moderne Boxen entwickelte sich über viele Jahrhunderte. Im Laufe der Zeit entstanden feste Regeln, Gewichtsklassen und internationale Verbände.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=85" alt="Boxring"><div class="card-content"><span class="tag">Boxgeschichte</span><h3>Die Geschichte des modernen Boxens</h3><p>Das moderne Boxen entwickelte sich über viele Jahrhunderte. Im Laufe der Zeit entstanden feste Regeln, Gewichtsklassen und internationale Verbände.</p></div></div>
 
-<div class="card news-card">
-<img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxhandschuhe">
-<div class="card-content">
-<span class="tag">Training</span>
-<h3>Wie bereiten sich Profiboxer auf Kämpfe vor?</h3>
-<p>Die Vorbereitung umfasst Technik, Kondition, taktische Planung und Erholung. Trainer und Sportler arbeiten gemeinsam an einer passenden Strategie.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxhandschuhe"><div class="card-content"><span class="tag">Training</span><h3>Wie bereiten sich Profiboxer auf Kämpfe vor?</h3><p>Die Vorbereitung umfasst Technik, Kondition, taktische Planung und Erholung. Trainer und Sportler arbeiten gemeinsam an einer passenden Strategie.</p></div></div>
 
-<div class="card news-card">
-<img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=800&q=85" alt="Fitness">
-<div class="card-content">
-<span class="tag">Fitness</span>
-<h3>Warum ist Beinarbeit so wichtig?</h3>
-<p>Beinarbeit hilft Boxern, den Abstand zu kontrollieren, sich zu bewegen und eine gute Position im Ring zu finden.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=800&q=85" alt="Training"><div class="card-content"><span class="tag">Fitness</span><h3>Warum ist Beinarbeit so wichtig?</h3><p>Beinarbeit hilft Boxern, den Abstand zu kontrollieren, sich zu bewegen und eine gute Position im Ring zu finden.</p></div></div>
 
-<div class="card news-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin_2017.jpg" alt="Gennady Golovkin">
-<div class="card-content">
-<span class="tag">Kasachstan</span>
-<h3>Gennady Golovkin: Ein Weltstar aus Kasachstan</h3>
-<p>Golovkin wurde in Karaganda geboren und entwickelte sich zu einem der erfolgreichsten Mittelgewichtsboxer seiner Generation. Seine Karriere ist ein wichtiger Teil der kasachischen Sportgeschichte.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin.jpg" alt="Gennady Golovkin"><div class="card-content"><span class="tag">Kasachstan</span><h3>Gennady Golovkin: Ein Weltstar aus Kasachstan</h3><p>Golovkin wurde in Karaganda geboren und entwickelte sich zu einem der erfolgreichsten Mittelgewichtsboxer seiner Generation. Seine Karriere ist ein wichtiger Teil der kasachischen Sportgeschichte.</p></div></div>
 
-<div class="card news-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oleksandr_Usyk.jpg" alt="Oleksandr Usyk">
-<div class="card-content">
-<span class="tag">Schwergewicht</span>
-<h3>Oleksandr Usyk und die Weltspitze</h3>
-<p>Usyk machte sich zunächst im Cruisergewicht einen Namen und wechselte später erfolgreich ins Schwergewicht. Seine technische und bewegliche Boxweise ist besonders bekannt.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=800&q=85" alt="Sport und Fitness"><div class="card-content"><span class="tag">Schwergewicht</span><h3>Oleksandr Usyk und die Weltspitze</h3><p>Usyk machte sich zunächst im Cruisergewicht einen Namen und wechselte später erfolgreich ins Schwergewicht. Seine technische und bewegliche Boxweise ist besonders bekannt.</p></div></div>
 
-<div class="card news-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_NYWTS.jpg" alt="Muhammad Ali">
-<div class="card-content">
-<span class="tag">Legenden</span>
-<h3>Muhammad Ali: Mehr als nur ein Boxer</h3>
-<p>Ali wurde nicht nur durch seine sportlichen Erfolge bekannt. Auch sein Auftreten und sein gesellschaftliches Engagement machten ihn zu einer weltweiten Persönlichkeit.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_portrait_in_Muhammad_Ali_The_Legend_Lives_On.jpg" alt="Muhammad Ali"><div class="card-content"><span class="tag">Legenden</span><h3>Muhammad Ali: Mehr als nur ein Boxer</h3><p>Ali wurde nicht nur durch seine sportlichen Erfolge bekannt. Auch sein Auftreten und sein gesellschaftliches Engagement machten ihn zu einer weltweiten Persönlichkeit.</p></div></div>
 
-<div class="card news-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Floyd_Mayweather,_Jr._cropped.jpg" alt="Floyd Mayweather">
-<div class="card-content">
-<span class="tag">Technik</span>
-<h3>Defensive Boxtechnik</h3>
-<p>Eine gute Verteidigung ist ein wichtiger Bestandteil des Boxens. Beweglichkeit, Timing und Konzentration spielen dabei eine große Rolle.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Sporttraining"><div class="card-content"><span class="tag">Technik</span><h3>Defensive Boxtechnik</h3><p>Eine gute Verteidigung ist ein wichtiger Bestandteil des Boxens. Beweglichkeit, Timing und Konzentration spielen dabei eine große Rolle.</p></div></div>
 
-<div class="card news-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manny_Pacquiao_2019.jpg" alt="Manny Pacquiao">
-<div class="card-content">
-<span class="tag">Weltboxen</span>
-<h3>Manny Pacquiao und acht Gewichtsklassen</h3>
-<p>Pacquiao schrieb Boxgeschichte, indem er Weltmeistertitel in acht verschiedenen Gewichtsklassen gewann.</p>
-</div>
-</div>
+<div class="card news-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manny_Pacquiao.jpg" alt="Manny Pacquiao"><div class="card-content"><span class="tag">Weltboxen</span><h3>Manny Pacquiao und acht Gewichtsklassen</h3><p>Pacquiao schrieb Boxgeschichte, indem er Weltmeistertitel in acht verschiedenen Gewichtsklassen gewann.</p></div></div>
+
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=85" alt="Sportliche Vorbereitung"><div class="card-content"><span class="tag">Vorbereitung</span><h3>Die Bedeutung der Regeneration</h3><p>Ausreichender Schlaf und Pausen helfen Sportlern, sich nach dem Training zu erholen und langfristig gesund zu bleiben.</p></div></div>
+
+<div class="card news-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Fitnessstudio"><div class="card-content"><span class="tag">Boxsport</span><h3>Amateurboxen und Profiboxen</h3><p>Beide Bereiche haben eigene Wettbewerbe und Regelwerke. Im Amateurboxen spielen nationale Meisterschaften und internationale Turniere eine wichtige Rolle.</p></div></div>
 
 </div>
 
-<div class="info-box">
-<h3>Hinweis</h3>
-<p>Diese Seite enthält Hintergrundartikel und keine automatisch aktualisierte Nachrichtenübersicht. Für aktuelle Ergebnisse und Termine solltest du die offiziellen Boxverbände und Sportnachrichten besuchen.</p>
-</div>
+<div class="info-box"><h3>Hinweis</h3><p>Diese Seite enthält Hintergrundartikel und keine automatisch aktualisierte Nachrichtenübersicht. Für aktuelle Ergebnisse und Termine solltest du die offiziellen Boxverbände und Sportnachrichten besuchen.</p></div>
 </div>
 </section>
 
@@ -505,59 +303,21 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 
 <div class="cards">
 
-<div class="card fight-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_vs_J%C3%BCrgen_Blin_-_1.jpg" alt="Ali gegen Blin" onerror="this.style.display='none'">
-<div class="card-content">
-<span class="tag">26. Dezember 1971</span>
-<h3>Muhammad Ali vs. Jürgen Blin</h3>
-<p>Ali gewann den Kampf in Zürich durch technischen K.o. in der siebten Runde.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=85" alt="Boxring"><div class="card-content"><span class="tag">26. Dezember 1971</span><h3>Muhammad Ali vs. Jürgen Blin</h3><p>Ali gewann den Kampf in Zürich durch technischen K.o. in der siebten Runde.</p></div></div>
 
-<div class="card fight-card">
-<img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=85" alt="Tyson gegen Holyfield">
-<div class="card-content">
-<span class="tag">28. Juni 1997</span>
-<h3>Mike Tyson vs. Evander Holyfield II</h3>
-<p>Der Rückkampf wurde durch einen Regelverstoß Tysons berühmt und endete mit seiner Disqualifikation.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=800&q=85" alt="Boxtraining"><div class="card-content"><span class="tag">28. Juni 1997</span><h3>Mike Tyson vs. Evander Holyfield II</h3><p>Der Rückkampf wurde durch einen Regelverstoß Tysons berühmt und endete mit seiner Disqualifikation.</p></div></div>
 
-<div class="card fight-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Floyd_Mayweather,_Jr._cropped.jpg" alt="Mayweather">
-<div class="card-content">
-<span class="tag">2. Mai 2015</span>
-<h3>Mayweather vs. Pacquiao</h3>
-<p>Mayweather gewann den lange erwarteten Weltergewichtskampf einstimmig nach Punkten.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/MGM_Mayweather_Pacquiao.jpg" alt="Mayweather und Pacquiao"><div class="card-content"><span class="tag">2. Mai 2015</span><h3>Mayweather vs. Pacquiao</h3><p>Mayweather gewann den lange erwarteten Weltergewichtskampf einstimmig nach Punkten.</p></div></div>
 
-<div class="card fight-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oleksandr_Usyk.jpg" alt="Usyk">
-<div class="card-content">
-<span class="tag">18. Mai 2024</span>
-<h3>Usyk vs. Fury I</h3>
-<p>Usyk besiegte Tyson Fury nach Punkten und wurde unangefochtener Schwergewichtsweltmeister der Vier-Gürtel-Ära.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Boxsport"><div class="card-content"><span class="tag">18. Mai 2024</span><h3>Usyk vs. Fury I</h3><p>Usyk besiegte Tyson Fury nach Punkten und wurde unangefochtener Schwergewichtsweltmeister der Vier-Gürtel-Ära.</p></div></div>
 
-<div class="card fight-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin_2017.jpg" alt="Golovkin">
-<div class="card-content">
-<span class="tag">16. September 2017</span>
-<h3>Golovkin vs. Canelo I</h3>
-<p>Der erste Kampf zwischen Gennady Golovkin und Saúl „Canelo“ Álvarez endete mit einem umstrittenen Unentschieden.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin_vs_Gabriel_Rosado.jpg" alt="Gennady Golovkin"><div class="card-content"><span class="tag">16. September 2017</span><h3>Golovkin vs. Canelo I</h3><p>Der erste Kampf zwischen Gennady Golovkin und Saúl „Canelo“ Álvarez endete mit einem umstrittenen Unentschieden.</p></div></div>
 
-<div class="card fight-card">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gennady_Golovkin_2017.jpg" alt="Golovkin">
-<div class="card-content">
-<span class="tag">15. September 2018</span>
-<h3>Golovkin vs. Canelo II</h3>
-<p>Im Rückkampf gewann Canelo eine knappe Mehrheitsentscheidung. Die Rivalität gehört zu den bekanntesten des modernen Mittelgewichts.</p>
-</div>
-</div>
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Boxhandschuhe"><div class="card-content"><span class="tag">15. September 2018</span><h3>Golovkin vs. Canelo II</h3><p>Im Rückkampf gewann Canelo eine knappe Mehrheitsentscheidung. Die Rivalität gehört zu den bekanntesten des modernen Mittelgewichts.</p></div></div>
+
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=85" alt="Sporttraining"><div class="card-content"><span class="tag">8. März 1971</span><h3>Ali vs. Frazier I</h3><p>Der erste Kampf zwischen Muhammad Ali und Joe Frazier war ein historisches Boxereignis. Frazier gewann nach Punkten.</p></div></div>
+
+<div class="card fight-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Boxtraining"><div class="card-content"><span class="tag">30. Oktober 1974</span><h3>Ali vs. George Foreman</h3><p>Der Kampf „Rumble in the Jungle“ fand in Kinshasa statt. Muhammad Ali gewann und wurde erneut Schwergewichtsweltmeister.</p></div></div>
 
 </div>
 </div>
@@ -576,6 +336,8 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=85" alt="Sporttraining">
 <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=85" alt="Fitness">
 <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85" alt="Fitnessstudio">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="Sportler">
+<img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=85" alt="Training und Ausdauer">
 </div>
 </div>
 </section>
@@ -586,35 +348,12 @@ Es verbindet Technik, Ausdauer, Konzentration und Disziplin.
 <h2 class="section-title">Die <span>Boxregeln</span></h2>
 <p class="section-description">Die wichtigsten Grundlagen des professionellen Boxens.</p>
 
-<div class="rule">
-<h3>1. Runden</h3>
-<p>Ein Profikampf besteht aus einer festgelegten Anzahl von Runden. Eine Runde dauert häufig drei Minuten. Die genaue Dauer und Rundenzahl hängen vom Wettbewerb ab.</p>
-</div>
-
-<div class="rule">
-<h3>2. Punkte</h3>
-<p>Punktrichter bewerten saubere Treffer, effektives Boxen und die Leistung während der Runde. Häufig wird das 10-Punkte-Muss-System verwendet.</p>
-</div>
-
-<div class="rule">
-<h3>3. Fouls</h3>
-<p>Verboten sind beispielsweise Schläge unter die Gürtellinie, Kopfstöße, Halten und Schlagen sowie das Schlagen eines am Boden befindlichen Gegners.</p>
-</div>
-
-<div class="rule">
-<h3>4. Knockout</h3>
-<p>Ein Kampf kann durch Knockout oder durch eine Entscheidung des Ringrichters beendet werden, wenn ein Weiterkämpfen nicht möglich oder nicht sicher ist.</p>
-</div>
-
-<div class="rule">
-<h3>5. Ausrüstung</h3>
-<p>Boxhandschuhe und Zahnschutz gehören zur typischen Ausrüstung. Weitere Schutzkleidung richtet sich nach Alter, Wettbewerb und Regelwerk.</p>
-</div>
-
-<div class="rule">
-<h3>6. Ringrichter</h3>
-<p>Der Ringrichter achtet auf die Einhaltung der Regeln und kann den Kampf unterbrechen oder beenden.</p>
-</div>
+<div class="rule"><h3>1. Runden</h3><p>Ein Profikampf besteht aus einer festgelegten Anzahl von Runden. Eine Runde dauert häufig drei Minuten. Die genaue Dauer und Rundenzahl hängen vom Wettbewerb ab.</p></div>
+<div class="rule"><h3>2. Punkte</h3><p>Punktrichter bewerten saubere Treffer, effektives Boxen und die Leistung während der Runde. Häufig wird das 10-Punkte-Muss-System verwendet.</p></div>
+<div class="rule"><h3>3. Fouls</h3><p>Verboten sind beispielsweise Schläge unter die Gürtellinie, Kopfstöße, Halten und Schlagen sowie das Schlagen eines am Boden befindlichen Gegners.</p></div>
+<div class="rule"><h3>4. Knockout</h3><p>Ein Kampf kann durch Knockout oder durch eine Entscheidung des Ringrichters beendet werden, wenn ein Weiterkämpfen nicht möglich oder nicht sicher ist.</p></div>
+<div class="rule"><h3>5. Ausrüstung</h3><p>Boxhandschuhe und Zahnschutz gehören zur typischen Ausrüstung. Weitere Schutzkleidung richtet sich nach Alter, Wettbewerb und Regelwerk.</p></div>
+<div class="rule"><h3>6. Ringrichter</h3><p>Der Ringrichter achtet auf die Einhaltung der Regeln und kann den Kampf unterbrechen oder beenden.</p></div>
 </div>
 </section>
 
@@ -653,6 +392,14 @@ window.scrollTo({top:0,behavior:"instant"});
 
 window.addEventListener("hashchange",showPage);
 window.addEventListener("DOMContentLoaded",showPage);
+
+// Wenn ein Bild nicht geladen werden kann, wird eine Ersatzgrafik angezeigt.
+document.querySelectorAll("img").forEach(img=>{
+img.addEventListener("error",function(){
+this.onerror=null;
+this.src="https://placehold.co/900x600/1b1b1b/ffffff?text=BOXING+WORLD";
+});
+});
 </script>
 
 </body>
